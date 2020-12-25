@@ -1,0 +1,1 @@
+This window outputs raw data as it is received, not how it is being processed and parsed.
