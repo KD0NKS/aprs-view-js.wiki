@@ -11,7 +11,7 @@
 ## Connections
 ### js-aprs-is
 
-## Parser
+## Parsers
 ### js-aprs-fap
 
 
