@@ -5,6 +5,7 @@
 * Leaflet
 
 ## Store
+* electron-store
 
 ## Settings
 
