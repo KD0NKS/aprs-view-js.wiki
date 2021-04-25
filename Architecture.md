@@ -1,11 +1,12 @@
 # Application
 ## Technologies
-* Electron
-* VueJs/Vuetify
-* Leaflet
+* [Electron](https://www.electronjs.org/)
+* [VueJs](https://vuejs.org/)
+* [Vuetify](https://vuetifyjs.com/)
+* [OpenLayers](https://openlayers.org/)
 
 ## Store
-* electron-store
+* [electron-store](https://github.com/sindresorhus/electron-store)
 
 ## Settings
 
