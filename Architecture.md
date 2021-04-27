@@ -17,7 +17,7 @@
 ### js-aprs-fap
 
 ## To Consider
-* [vue-rx](https://github.com/vuejs/vue-rx)
+* [vue-rx](https://github.com/vuejs/vue-rx) - This would replace bus implemented in main.ts
 
 
 
