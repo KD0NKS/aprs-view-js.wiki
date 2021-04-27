@@ -16,6 +16,8 @@
 ## Parsers
 ### js-aprs-fap
 
+## To Consider
+* [vue-rx](https://github.com/vuejs/vue-rx)
 
 
 
