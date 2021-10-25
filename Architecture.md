@@ -1,5 +1,5 @@
 # Application
-## Technologies
+## Key Technologies/Libraries
 * [Electron](https://www.electronjs.org/)
 * [VueJs](https://vuejs.org/)
 * [Vuetify](https://vuetifyjs.com/)
@@ -12,6 +12,7 @@
 
 ## Connections
 ### js-aprs-is
+### js-aprs-tnc
 
 ## Parsers
 ### js-aprs-fap
