@@ -2,7 +2,7 @@
 ## Key Technologies/Libraries
 * [Electron](https://www.electronjs.org/)
 * [VueJs](https://vuejs.org/)
-* [Vuetify](https://vuetifyjs.com/)
+* [Quasar](https://quasar.dev/)
 * [OpenLayers](https://openlayers.org/)
 
 ## Store
@@ -12,7 +12,7 @@
 
 ## Connections
 ### js-aprs-is
-### js-aprs-tnc
+### js-aprs-tnc - temporarily suspended development
 
 ## Parsers
 ### js-aprs-fap
