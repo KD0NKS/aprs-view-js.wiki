@@ -4,7 +4,5 @@ You must use yarn to build the project.  Using npm will result in conflicting de
 ## Building for distribution
 https://nklayman.github.io/vue-cli-plugin-electron-builder/guide/recipes.html#multiple-pages
 
-# Future considerations
-Vuex 4 will bork the store/state
-* https://dev.to/3vilarthas/vuex-typescript-m4j
-* https://dev.to/shubhadip/vue-3-vuex-4-modules-typescript-2i2o
+## Images
+Images in src/assets/* should be kept in sync with src/services/APRSSymbolService.ts.  The values in APRSSymbolService was set to data to improve performance.
